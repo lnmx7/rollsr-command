@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/rollsr-command)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `Roles` `Moderation` `Bot` `Code`
 
 ## 🚀 Setup
